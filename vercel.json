@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "xn--sobrevivdiciembre-kvb.theshockcoffee.com" }],
+      "destination": "https://suplementos.theshockcoffee.com/",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "sobrevividiciembre.theshockcoffee.com" }],
+      "destination": "https://suplementos.theshockcoffee.com/",
+      "permanent": false
+    }
+  ]
+}
